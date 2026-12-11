@@ -1,0 +1,195 @@
+{
+  "common": {
+    "loading": "Cargando…",
+    "error": "Error",
+    "cancel": "Cancelar",
+    "back": "Atrás",
+    "retry": "Reintentar",
+    "confirm": "Confirmar",
+    "save": "Guardar",
+    "points": "puntos"
+  },
+  "app": {
+    "name": "NIDHI",
+    "subtitle": "Búsqueda del tesoro",
+    "slogan": "Explora. Supera. Descubre."
+  },
+  "auth": {
+    "password": "Contraseña",
+    "enter": "Entrar",
+    "wrong": "Contraseña incorrecta",
+    "logout": "Cerrar sesión"
+  },
+  "register": {
+    "subtitle": "Introduce los nombres de los integrantes",
+    "namePlaceholder": "Nombre del integrante",
+    "submit": "Registrar equipo"
+  },
+  "home": {
+    "title": "Bienvenido a NIDHI",
+    "subtitle": "Escanea el código QR de tu equipo para comenzar",
+    "scanQr": "Escanear QR",
+    "scanning": "Escaneando…",
+    "orSelectTeam": "o selecciona tu equipo",
+    "selectTeam": "Seleccionar equipo",
+    "teamNotFound": "No se encontró ningún equipo con ese código.",
+    "scanError": "No se pudo acceder a la cámara.",
+    "noTeams": "No hay equipos configurados todavía.",
+    "continue": "Continuar"
+  },
+  "dashboard": {
+    "title": "Panel del equipo",
+    "progress": "Progreso",
+    "score": "Puntuación",
+    "letters": "Letras",
+    "secretWord": "Palabra secreta",
+    "nextClue": "Siguiente pista",
+    "pruebas": "Pruebas",
+    "completed": "Superadas",
+    "locked": "Bloqueada",
+    "unlocked": "Desbloqueada",
+    "availableScore": "Puntuación disponible",
+    "classification": "Clasificación",
+    "logout": "Salir",
+    "noClue": "Has superado todas las pruebas.",
+    "waitingStart": "La competición todavía no ha comenzado.",
+    "finalChallenge": "Desafío final"
+  },
+  "classification": {
+    "title": "Clasificación general",
+    "rank": "Puesto",
+    "team": "Equipo",
+    "score": "Puntos"
+  },
+  "admin": {
+    "title": "Panel de administración",
+    "startGame": "Iniciar partida",
+    "finishGame": "Finalizar partida",
+    "status": "Estado",
+    "pending": "Pendiente",
+    "active": "En curso",
+    "finished": "Finalizada",
+    "teams": "Equipos",
+    "pruebas": "Pruebas",
+    "judges": "Jueces",
+    "qrTeams": "Códigos QR de equipos",
+    "qrStations": "Códigos QR de estaciones",
+    "inProgress": "Competición en curso",
+    "registeredCount": "{{count}} de {{total}} equipos registrados",
+    "allRegistered": "Todos los equipos registrados",
+    "scanHint": "Escanea este QR e introduce los nombres de los integrantes",
+    "finishedMessage": "Competición finalizada",
+    "newGame": "Nueva competición"
+  },
+  "judge": {
+    "title": "Panel del juez",
+    "panel": "Panel",
+    "validate": "Validar",
+    "validated": "Validada",
+    "selectTeam": "Selecciona un equipo",
+    "noTeam": "Equipo no seleccionado",
+    "throw20": "+20 pts (5 m)",
+    "throw12": "+12 pts (3 m)",
+    "throw5": "+5 pts (1 m)",
+    "throw0": "Fallo (0 pts)",
+    "throws": "Lanzamientos",
+    "remaining": "Restantes",
+    "undo": "Deshacer último",
+    "validRun": "Balón válido +25",
+    "failedRun": "Balón fallido",
+    "runs": "Recorridos",
+    "participation": "Participación",
+    "allParticipated": "Todos han participado",
+    "validateDefinitive": "Validar definitiva",
+    "completedAlready": "Prueba ya superada"
+  },
+  "prueba": {
+    "physical": "Prueba física: validación por el juez.",
+    "inDevelopment": "Prueba en desarrollo",
+    "alreadyCompleted": "Prueba ya superada",
+    "numeroObjetivo": {
+      "title": "El número objetivo",
+      "target": "Objetivo",
+      "selectNumber": "Selecciona un número",
+      "selectOperation": "Selecciona una operación",
+      "retries": "Reintentos",
+      "reset": "Reiniciar",
+      "history": "Historial",
+      "availableScore": "Puntuación disponible",
+      "wrongResult": "Resultado incorrecto. Vuelve a intentarlo.",
+      "divisionByZero": "No se puede dividir entre cero."
+    },
+    "common": {
+      "retries": "Reintentos",
+      "availableScore": "Puntuación disponible",
+      "check": "Comprobar",
+      "reset": "Reiniciar",
+      "wrong": "Respuesta incorrecta",
+      "start": "Comenzar",
+      "correct": "¡Correcto!"
+    },
+    "balanza": {
+      "scales": "Balanzas",
+      "finalOperation": "Operación final"
+    },
+    "cajaFuerte": {
+      "clues": "Pistas",
+      "enterCode": "Introduce la combinación",
+      "open": "Abrir caja fuerte"
+    },
+    "luces": {
+      "lightsOn": "Luces encendidas",
+      "moves": "Movimientos",
+      "restarts": "Reinicios",
+      "resetConfirm": "¿Reiniciar el tablero? Se contará como un reinicio."
+    },
+    "memoria": {
+      "memorize": "Memoriza la secuencia",
+      "order": "Coloca las esferas en el orden correcto",
+      "verify": "Comprobar"
+    },
+    "stroop": {
+      "consecutive": "Aciertos consecutivos"
+    },
+    "reflejos": {
+      "targetColor": "Color objetivo",
+      "start": "Iniciar",
+      "hits": "Aciertos",
+      "errors": "Errores",
+      "missed": "No pulsados",
+      "validate": "Validar puntuación",
+      "repeat": "Repetir prueba"
+    },
+    "laberinto": {
+      "collisions": "Colisiones",
+      "instructions": "Inclina el dispositivo para mover la bola"
+    },
+    "result": {
+      "success": "¡Prueba superada!",
+      "score": "Puntuación",
+      "letter": "Letra obtenida",
+      "continue": "Continuar",
+      "backDashboard": "Volver al panel"
+    },
+    "final": {
+      "title": "Desafío final",
+      "subtitle": "Ordena tus letras y descubre la palabra secreta",
+      "letters": "Tus letras",
+      "enterWord": "Introduce la palabra secreta",
+      "validate": "Validar código final",
+      "wrong": "Palabra incorrecta. Inténtalo de nuevo.",
+      "cooldown": "Espera {{seconds}}s antes de reintentar",
+      "missionCompleted": "Misión completada",
+      "team": "Equipo",
+      "members": "Integrantes",
+      "secretWord": "Palabra secreta",
+      "completedPruebas": "Pruebas completadas",
+      "accumulatedScore": "Puntuación acumulada",
+      "finishOrder": "Posición de llegada",
+      "finishBonus": "Bonificación por finalización",
+      "finalScore": "Puntuación total",
+      "totalTime": "Tiempo total",
+      "notAllCompleted": "Debes completar todas las pruebas para acceder al desafío final."
+    }
+  }
+}
